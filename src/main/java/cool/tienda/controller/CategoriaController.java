@@ -7,7 +7,7 @@ import org.springframework.http.HttpStatus;
 import org.springframework.web.bind.annotation.*;
 
 /// Capa de presentación: recibe las peticiones HTTP y responde en JSON
-@CrossOrigin(originPatterns = "http://localhost:*")
+@CrossOrigin(originPatterns = {"http://localhost:*", "https://*.vercel.app"})
 @RestController
 @RequestMapping("/api/categorias")
 public class CategoriaController {
